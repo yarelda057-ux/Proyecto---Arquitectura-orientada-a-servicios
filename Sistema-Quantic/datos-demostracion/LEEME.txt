@@ -1,0 +1,8 @@
+DATOS DE DEMOSTRACION
+15 productos internos (10 equipos y 5 transceptores).
+15 proveedores ficticios con 15 productos cada uno: 225 productos de stock mayorista.
+Precios ilustrativos en USD; no son cotizaciones comerciales.
+Los catalogos fueron validados y confirmados mediante las rutas del servicio.
+Los correos example.invalid no son destinatarios reales. Recordatorios desactivados para estos proveedores.
+No se crearon cuentas ni contraseñas de mayoristas. Pueden habilitarse desde Registro.
+Los registros previos se conservaron.

@@ -1,0 +1,246 @@
+[
+  [
+    {
+      "_id": "6b1204db942753b70ff8eb2e",
+      "p_n": "DEMO-INT-APW6",
+      "state": "Refurbished",
+      "descripcion": "Punto de acceso Wi-Fi 6 interior",
+      "s_n": [
+        "DEMO-05-001",
+        "DEMO-05-002",
+        "DEMO-05-003",
+        "DEMO-05-004",
+        "DEMO-05-005",
+        "DEMO-05-006"
+      ],
+      "cantidad": 6,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb31",
+      "p_n": "DEMO-INT-FW100",
+      "state": "New",
+      "descripcion": "Firewall de red para sucursal",
+      "s_n": [
+        "DEMO-06-001",
+        "DEMO-06-002"
+      ],
+      "cantidad": 2,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb37",
+      "p_n": "DEMO-INT-NAS04",
+      "state": "New",
+      "descripcion": "Almacenamiento NAS de cuatro bahias",
+      "s_n": [
+        "DEMO-08-001",
+        "DEMO-08-002",
+        "DEMO-08-003",
+        "DEMO-08-004"
+      ],
+      "cantidad": 4,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb3d",
+      "p_n": "DEMO-INT-RACK12",
+      "state": "New",
+      "descripcion": "Gabinete de comunicaciones 12U",
+      "s_n": [
+        "DEMO-10-001",
+        "DEMO-10-002",
+        "DEMO-10-003",
+        "DEMO-10-004",
+        "DEMO-10-005",
+        "DEMO-10-006"
+      ],
+      "cantidad": 6,
+      "p_a": "Producción",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb2b",
+      "p_n": "DEMO-INT-RTR01",
+      "state": "New",
+      "descripcion": "Router empresarial doble enlace WAN",
+      "s_n": [
+        "DEMO-04-001",
+        "DEMO-04-002",
+        "DEMO-04-003",
+        "DEMO-04-004",
+        "DEMO-04-005"
+      ],
+      "cantidad": 5,
+      "p_a": "Producción",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb34",
+      "p_n": "DEMO-INT-SRV01",
+      "state": "New",
+      "descripcion": "Servidor rack 1U 32 GB RAM",
+      "s_n": [
+        "DEMO-07-001",
+        "DEMO-07-002",
+        "DEMO-07-003"
+      ],
+      "cantidad": 3,
+      "p_a": "Producción",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb22",
+      "p_n": "DEMO-INT-SW24",
+      "state": "Refurbished",
+      "descripcion": "Switch administrable 24 puertos Gigabit",
+      "s_n": [
+        "DEMO-01-001",
+        "DEMO-01-002"
+      ],
+      "cantidad": 2,
+      "p_a": "Producción",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb25",
+      "p_n": "DEMO-INT-SW48",
+      "state": "New",
+      "descripcion": "Switch administrable 48 puertos Gigabit",
+      "s_n": [
+        "DEMO-02-001",
+        "DEMO-02-002",
+        "DEMO-02-003"
+      ],
+      "cantidad": 3,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb28",
+      "p_n": "DEMO-INT-SWPOE",
+      "state": "New",
+      "descripcion": "Switch PoE 24 puertos para telefonia y acceso",
+      "s_n": [
+        "DEMO-03-001",
+        "DEMO-03-002",
+        "DEMO-03-003",
+        "DEMO-03-004"
+      ],
+      "cantidad": 4,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb3a",
+      "p_n": "DEMO-INT-UPS15",
+      "state": "Refurbished",
+      "descripcion": "UPS online 1500 VA",
+      "s_n": [
+        "DEMO-09-001",
+        "DEMO-09-002",
+        "DEMO-09-003",
+        "DEMO-09-004",
+        "DEMO-09-005"
+      ],
+      "cantidad": 5,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    }
+  ],
+  [
+    {
+      "_id": "6b1204db942753b70ff8eb4c",
+      "p_n": "DEMO-INT-DAC3",
+      "state": "New",
+      "descripcion": "Cable DAC SFP+ 10 Gb de 3 metros",
+      "s_n": [
+        "DEMO-15-001",
+        "DEMO-15-002",
+        "DEMO-15-003",
+        "DEMO-15-004",
+        "DEMO-15-005",
+        "DEMO-15-006"
+      ],
+      "cantidad": 6,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb49",
+      "p_n": "DEMO-INT-SFP10LR",
+      "state": "New",
+      "descripcion": "Transceptor SFP+ 10 Gb monomodo LR",
+      "s_n": [
+        "DEMO-14-001",
+        "DEMO-14-002",
+        "DEMO-14-003",
+        "DEMO-14-004",
+        "DEMO-14-005"
+      ],
+      "cantidad": 5,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb46",
+      "p_n": "DEMO-INT-SFP10SR",
+      "state": "Refurbished",
+      "descripcion": "Transceptor SFP+ 10 Gb multimodo SR",
+      "s_n": [
+        "DEMO-13-001",
+        "DEMO-13-002",
+        "DEMO-13-003",
+        "DEMO-13-004"
+      ],
+      "cantidad": 4,
+      "p_a": "Producción",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb43",
+      "p_n": "DEMO-INT-SFP1LX",
+      "state": "New",
+      "descripcion": "Transceptor SFP 1 Gb monomodo LX",
+      "s_n": [
+        "DEMO-12-001",
+        "DEMO-12-002",
+        "DEMO-12-003"
+      ],
+      "cantidad": 3,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    },
+    {
+      "_id": "6b1204db942753b70ff8eb40",
+      "p_n": "DEMO-INT-SFP1SX",
+      "state": "New",
+      "descripcion": "Transceptor SFP 1 Gb multimodo SX",
+      "s_n": [
+        "DEMO-11-001",
+        "DEMO-11-002"
+      ],
+      "cantidad": 2,
+      "p_a": "Almacén",
+      "marca": "Quantic",
+      "__v": 0
+    }
+  ]
+]

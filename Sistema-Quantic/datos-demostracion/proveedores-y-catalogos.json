@@ -1,0 +1,107 @@
+[
+  {
+    "proveedor": "Andes Networking",
+    "idMayorista": "MAY-DEMO-FINAL-01",
+    "productos": 15,
+    "idLote": "LOTE-2026-7111C0AFA125",
+    "archivo": "catalogo-01.xlsx"
+  },
+  {
+    "proveedor": "Pacífico Infraestructura",
+    "idMayorista": "MAY-DEMO-FINAL-02",
+    "productos": 15,
+    "idLote": "LOTE-2026-6BBB70E8C1AC",
+    "archivo": "catalogo-02.xlsx"
+  },
+  {
+    "proveedor": "Inti Conectividad",
+    "idMayorista": "MAY-DEMO-FINAL-03",
+    "productos": 15,
+    "idLote": "LOTE-2026-AA66C0B1C3A5",
+    "archivo": "catalogo-03.xlsx"
+  },
+  {
+    "proveedor": "Killa Data Center",
+    "idMayorista": "MAY-DEMO-FINAL-04",
+    "productos": 15,
+    "idLote": "LOTE-2026-9D65B1ED8879",
+    "archivo": "catalogo-04.xlsx"
+  },
+  {
+    "proveedor": "Misti Seguridad",
+    "idMayorista": "MAY-DEMO-FINAL-05",
+    "productos": 15,
+    "idLote": "LOTE-2026-D0D187FC5836",
+    "archivo": "catalogo-05.xlsx"
+  },
+  {
+    "proveedor": "Qori Soluciones TI",
+    "idMayorista": "MAY-DEMO-FINAL-06",
+    "productos": 15,
+    "idLote": "LOTE-2026-9805577E1BD3",
+    "archivo": "catalogo-06.xlsx"
+  },
+  {
+    "proveedor": "Chaski Redes",
+    "idMayorista": "MAY-DEMO-FINAL-07",
+    "productos": 15,
+    "idLote": "LOTE-2026-9E5F7658B6DB",
+    "archivo": "catalogo-07.xlsx"
+  },
+  {
+    "proveedor": "Norte Digital",
+    "idMayorista": "MAY-DEMO-FINAL-08",
+    "productos": 15,
+    "idLote": "LOTE-2026-4B7B7916B4BD",
+    "archivo": "catalogo-08.xlsx"
+  },
+  {
+    "proveedor": "Sur Tecnología",
+    "idMayorista": "MAY-DEMO-FINAL-09",
+    "productos": 15,
+    "idLote": "LOTE-2026-ADC3019A1329",
+    "archivo": "catalogo-09.xlsx"
+  },
+  {
+    "proveedor": "Amazonas Telecom",
+    "idMayorista": "MAY-DEMO-FINAL-10",
+    "productos": 15,
+    "idLote": "LOTE-2026-36F97BA1742A",
+    "archivo": "catalogo-10.xlsx"
+  },
+  {
+    "proveedor": "Costa Sistemas",
+    "idMayorista": "MAY-DEMO-FINAL-11",
+    "productos": 15,
+    "idLote": "LOTE-2026-1F1413A445AF",
+    "archivo": "catalogo-11.xlsx"
+  },
+  {
+    "proveedor": "Sierra Computing",
+    "idMayorista": "MAY-DEMO-FINAL-12",
+    "productos": 15,
+    "idLote": "LOTE-2026-A60E495633D1",
+    "archivo": "catalogo-12.xlsx"
+  },
+  {
+    "proveedor": "Valle Infraestructura",
+    "idMayorista": "MAY-DEMO-FINAL-13",
+    "productos": 15,
+    "idLote": "LOTE-2026-1FAE56360FFB",
+    "archivo": "catalogo-13.xlsx"
+  },
+  {
+    "proveedor": "Horizonte TI",
+    "idMayorista": "MAY-DEMO-FINAL-14",
+    "productos": 15,
+    "idLote": "LOTE-2026-D21FDFF91DD6",
+    "archivo": "catalogo-14.xlsx"
+  },
+  {
+    "proveedor": "Pukara Comunicaciones",
+    "idMayorista": "MAY-DEMO-FINAL-15",
+    "productos": 15,
+    "idLote": "LOTE-2026-20719F6BA568",
+    "archivo": "catalogo-15.xlsx"
+  }
+]
